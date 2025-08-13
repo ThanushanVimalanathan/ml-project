@@ -150,9 +150,10 @@ elif menu == "Model Performance":
 elif menu == "About":
     st.header("About This App")
     st.write("""
-    **Developer:** Nithya  
+    **Developer:**Thanushaan  
     **Dataset:** Titanic Survival Data  
     **Framework:** Streamlit  
     **Description:**  
     A complete machine learning pipeline from EDA to model deployment on Streamlit Cloud.
     """)
+

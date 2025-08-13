@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: titanic-app
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: titanic
+  template:
+    metadata:
+      labels:
+        app: titanic
+    spec:
+      containers:
+      - name: titanic-container
+        image: your-docker-image
+        ports:
+        - containerPort: 8501
+        env:
+        - name: PORT
+          value: "8501"
